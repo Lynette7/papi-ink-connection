@@ -11,6 +11,9 @@ importers:
       '@polkadot-api/descriptors':
         specifier: file:.papi/descriptors
         version: file:.papi/descriptors(polkadot-api@1.19.1(postcss@8.5.6)(rxjs@7.8.2))
+      '@polkadot-api/pjs-signer':
+        specifier: ^0.6.15
+        version: 0.6.15
       '@polkadot-api/sdk-ink':
         specifier: ^0.4.4
         version: 0.4.4(@polkadot-api/ink-contracts@0.4.0)(polkadot-api@1.19.1(postcss@8.5.6)(rxjs@7.8.2))(rxjs@7.8.2)
